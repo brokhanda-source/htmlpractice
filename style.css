@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+ul{
+    list-style: none;
+}
+
+
+._container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header__flex__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.header__img{
+    width: 300px;
+}
+
+.header__list{
+     display: flex;
+     align-items: center;
+     gap: 30px;
+     font-family: "Inter", sans-serif;
+     font-size: 18px;
+     font-weight: 500;
+}
+
+.second__block__title{
+     font-family: inter, sans-serif;
+     font-size: 18px;
+     font-weight: 500;
+     margin-bottom: 20px;
+}
+
+.second__block__desc{
+    font-family: inter, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    width: 580px;
+}
+
+
+.second__block__flex__container{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+
+.second__block__img{
+    width: 600px;
+}
+.third__block{
+    margin-top: 144px;
+   background: url('./images/city.png');
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   height: 600px;
+   text-align: center;
+   /* padding: 74px 0px 199px 0px; */
+   padding-top: 74px ;
+   padding-bottom: 199px ;
+}
+
+.third__block_title{
+ font-family: inter, sans-serif;
+ font-size: 18px;
+ font-weight: 700;
+ color: #ffffff;
+ margin-bottom: 126px;
+}
+.third__block_subtitle{
+ font-family: inter, sans-serif;
+ font-size: 40px;
+ font-weight: 700;
+ color: #ffffff;
+ margin-bottom: 39px;
+}
+.third__block_desc{
+ font-family: inter, sans-serif;
+ font-size: 18px;
+ font-weight: 700;
+ color: #ffffff;
+ width: 608px;
+ margin: 0 auto;
+}
+
+.fourth__block{
+
+}
+.fourth__block__flex__container{
+    display: flex;
+    margin-top: 120px;
+    margin-bottom: 92px;
+}
+.fourth__block_image{
+    margin-right: 109px;
+
+
+}
+.fourth__block__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.fourth__block__img{
+width: 642px;
+}
+
+.fourth__block_title{
+ font-family: inter, sans-serif;
+ font-size: 18px;
+ font-weight: 700;
+ color: #000000;
+ margin-bottom: 21px;
+    
+}
+.fourth__block_subtitle{
+     font-family: inter, sans-serif;
+ font-size: 40px;
+ font-weight: 700;
+ color: #000000;
+ margin-bottom: 33px;    
+ width: 588px;
+}
+.fourth__block_desc{
+ font-family: inter, sans-serif;
+ font-size: 18px;
+ font-weight: 700;
+ color: #000000;
+ margin-bottom: 21px;
+ width: 449px;
+}
+
